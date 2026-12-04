@@ -134,7 +134,7 @@
       --c-primary-2: #103040;
       --c-text:      #2b2b2b;
       --c-muted:     #6b7280;
-      --c-accent-bg: #C5E8EC;
+      --c-accent-bg: #FFD84D;
       --c-yellow:    #FFD84D;
       --c-white:     #FFFFFF;
       --c-gray:      #f6f6f4;
@@ -445,7 +445,7 @@
     .related-card:hover { transform: translateY(-3px); background: #eef3f2; }
     .related-thumb { position: relative; aspect-ratio: 16 / 9; background: #00222C; overflow: hidden; }
     .related-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .related-badge { position: absolute; left: .75rem; bottom: .75rem; background: #C5E8EC; color: #00222C; font-size: .62rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: .25rem .6rem; border-radius: 20px; }
+    .related-badge { position: absolute; left: .75rem; bottom: .75rem; background: #FFD84D; color: #00222C; font-size: .62rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: .25rem .6rem; border-radius: 20px; }
     .related-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .4rem; flex: 1; }
     .article-wrap .related-card p { margin: 0; }
     .article-wrap .related-card .related-date { font-size: .78rem; color: #6b6b6b; }
@@ -453,6 +453,11 @@
     .article-wrap .related-card .related-ex { font-size: .88rem; line-height: 1.5; color: #4a4a4a; }
     .related-read { margin-top: auto; padding-top: .4rem; font-size: .85rem; font-weight: 600; color: #1A6E78; }
     @media (max-width: 860px) { .related-grid { grid-template-columns: minmax(0,1fr); } .related-thumb { aspect-ratio: 16 / 7; } }
+      /* ── Gelbe Akzente (04.12.2026) ── */
+    .article-wrap a { text-decoration-color: #FFD84D; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+    .article-wrap a:hover { opacity: 1; background: rgba(255,216,77,.35); }
+    .article-wrap ul li::before, .summary-box ul li::before { background: #FFD84D; box-shadow: 0 0 0 1.5px #00222C; }
+    .article-wrap .btn-yellow, .article-wrap .inline-cta a, .article-wrap .related-card, .article-wrap a.btn-dark { text-decoration: none; background-clip: padding-box; }
   </style>
 </head>
 <body>
