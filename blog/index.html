@@ -452,6 +452,18 @@
     .nav-whatsapp { background: #FFD84D; color: #00222C; display: inline-flex; align-items: center; text-decoration: none; width: auto; height: auto; gap: .5rem; padding: .65rem 1.1rem; border-radius: 999px; font-family: Inter, system-ui, sans-serif; font-size: .95rem; font-weight: 600; }
     .fam-toggle.open .bar, .nav-overlay-open .fam-toggle .bar { background: #f9f5f0; }
     .nav-overlay-open .fam-linkedin { color: #FFD84D; }
+      /* ── Menü: ganzes Overlay wird gelb beim Hover aufs Logo (04.12.2026) ── */
+    .nav-overlay { transition: opacity .35s ease, visibility 0s linear .35s, background-color .35s ease; }
+    .nav-overlay.open { transition: opacity .35s ease, background-color .35s ease; }
+    .nav-overlay .nav-link, .nav-overlay .nav-whatsapp, .nav-overlay-logo-mark { transition: color .35s ease, background-color .35s ease, opacity .35s ease, transform .35s ease; }
+    .nav-overlay:has(.nav-overlay-logo-link:hover) { background-color: #FFD84D; background-image: radial-gradient(circle, rgba(0,34,44,.14) 1px, transparent 1px); }
+    .nav-overlay:has(.nav-overlay-logo-link:hover) .nav-overlay-logo-link { background: transparent; }
+    .nav-overlay:has(.nav-overlay-logo-link:hover) .nav-overlay-logo-mark { background-color: #00222C; }
+    .nav-overlay:has(.nav-overlay-logo-link:hover) .nav-link { color: #00222C; }
+    .nav-overlay:has(.nav-overlay-logo-link:hover) .nav-whatsapp { background: #00222C; color: #FFD84D; }
+    body:has(.nav-overlay-logo-link:hover) .fam-linkedin { color: #00222C; }
+    body:has(.nav-overlay-logo-link:hover) .fam-toggle .bar { background: #00222C; }
+    body:has(.nav-overlay-logo-link:hover) .fam-toggle { color: #00222C; border-color: #00222C; }
   </style>
 </head>
 <body>
