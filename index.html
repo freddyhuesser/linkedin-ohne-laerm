@@ -63,6 +63,53 @@
           "https://marketing.ch/author/freddyhuesser/",
           "https://www.wikidata.org/wiki/Q140664671"
         ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ohnelaerm.ch/#faq",
+        "inLanguage": "de-CH",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Für wen ist das?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Für Führungskräfte und ihre Teams, die wissen, dass ihre Kommunikation ihre Reputation prägt und dafür ein System wollen. Am meisten bringt es, wenn mindestens eine Person aus der Geschäftsleitung dabei ist. Der Workshop ist für 1 bis 6 Personen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was passiert im Workshop?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wir klären, wo eure Reputation heute steht, welche Themen ihr besetzen wollt und wie eure Kommunikation aufgebaut ist. Ich zeige euch, wie KI die Organisation dahinter übernimmt. Dann arbeiten wir an euren eigenen Fragen. Den Workshop gibt es an einem Tag oder in vier Modulen à zwei Stunden über acht Wochen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was macht die KI und was nicht?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die KI sammelt Gedanken, ordnet Wissen, recherchiert, plant Inhalte, erinnert an Fristen und koordiniert das Team. Beim Schreiben hilft sie mit. Eure Haltung, eure Entscheide und eure Beziehungen übernimmt sie nicht. Was veröffentlicht wird, gebt ihr frei."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie viel Zeit braucht es danach noch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Für die Organisation deutlich weniger als heute. Für Inhalte, Haltung und Beziehungen braucht es weiterhin Zeit und Aufmerksamkeit. Wie viel, hängt davon ab, wie oft ihr kommunizieren wollt. Das legen wir im Workshop gemeinsam fest."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was kostet es?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Der Workshop kostet CHF 3'800, der Workshop mit Strategie CHF 7'400. Die Begleitung über vier Monate kostet insgesamt CHF 14'600, der Workshop mit Strategie ist darin der erste Monat. Den Aufbau des Systems in euren Werkzeugen offeriere ich nach Aufwand. Alle Preise exkl. MwSt."
+            }
+          }
+        ]
       }
     ]
   }
@@ -752,6 +799,14 @@
       .kis { grid-template-columns: minmax(0,1fr); gap: 1.4rem; }
       .kis-step:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -1.3rem; transform: translateX(-50%); }
     }
+
+    /* ── FAQ ──────────────────────────────── */
+    .faq-section { background: var(--c-gray); }
+    .faq-section .section-header { margin-bottom: 2.5rem; }
+    .faq-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 2.25rem 3.5rem; max-width: 1000px; }
+    .faq-q { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 1.3rem; color: var(--c-primary); margin-bottom: .6rem; line-height: 1.25; }
+    .faq-a { font-size: 1rem; line-height: 1.75; color: var(--c-text); }
+    @media (max-width: 800px) { .faq-list { grid-template-columns: minmax(0,1fr); gap: 2rem; } }
 
     /* ── REVEAL ─────────────────────────────── */
     .reveal {
@@ -2882,6 +2937,38 @@
   </div>
 </section>
 
+<!-- ══════════════ FAQ ══════════════ -->
+<section class="faq-section" id="faq">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <p class="section-lbl">Fragen</p>
+      <h2 class="section-title">Was Führungskräfte vor einem Gespräch wissen wollen</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <h3 class="faq-q">Für wen ist das?</h3>
+        <p class="faq-a">Für Führungskräfte und ihre Teams, die wissen, dass ihre Kommunikation ihre Reputation prägt und dafür ein System wollen. Am meisten bringt es, wenn mindestens eine Person aus der Geschäftsleitung dabei ist. Der Workshop ist für 1 bis 6 Personen.</p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q">Was passiert im Workshop?</h3>
+        <p class="faq-a">Wir klären, wo eure Reputation heute steht, welche Themen ihr besetzen wollt und wie eure Kommunikation aufgebaut ist. Ich zeige euch, wie KI die Organisation dahinter übernimmt. Dann arbeiten wir an euren eigenen Fragen. Den Workshop gibt es an einem Tag oder in vier Modulen à zwei Stunden über acht Wochen.</p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q">Was macht die KI und was nicht?</h3>
+        <p class="faq-a">Die KI sammelt Gedanken, ordnet Wissen, recherchiert, plant Inhalte, erinnert an Fristen und koordiniert das Team. Beim Schreiben hilft sie mit. Eure Haltung, eure Entscheide und eure Beziehungen übernimmt sie nicht. Was veröffentlicht wird, gebt ihr frei.</p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q">Wie viel Zeit braucht es danach noch?</h3>
+        <p class="faq-a">Für die Organisation deutlich weniger als heute. Für Inhalte, Haltung und Beziehungen braucht es weiterhin Zeit und Aufmerksamkeit. Wie viel, hängt davon ab, wie oft ihr kommunizieren wollt. Das legen wir im Workshop gemeinsam fest.</p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q">Was kostet es?</h3>
+        <p class="faq-a">Der Workshop kostet CHF 3'800, der Workshop mit Strategie CHF 7'400. Die Begleitung über vier Monate kostet insgesamt CHF 14'600, der Workshop mit Strategie ist darin der erste Monat. Den Aufbau des Systems in euren Werkzeugen offeriere ich nach Aufwand. Alle Preise exkl. MwSt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ══════════════ KALENDER / CTA ══════════════ -->
 <section class="cta-section" id="kontakt">
   <div class="section-inner cta-inner">
@@ -3025,7 +3112,7 @@
 
   // FAM colour: switch bars to dark when over light sections
   const famWrap = document.getElementById('famWrap');
-  const lightSections = document.querySelectorAll('.einleitung, .workshop-section, .coaching-section, .kontakt-section, .ueber-mich, .reviews-section');
+  const lightSections = document.querySelectorAll('.einleitung, .workshop-section, .coaching-section, .kontakt-section, .ueber-mich, .reviews-section, .faq-section');
   function updateFamColor() {
     const famY = window.scrollY + famWrap.getBoundingClientRect().top + 24;
     let isLight = false;
